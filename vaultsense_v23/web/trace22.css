@@ -1,0 +1,238 @@
+/* File attribution shares the Live monitor theme and uses no additional animation. */
+.live21 .t-live,
+.t-title,
+.t-top,
+.t-top > div,
+.t-foot,
+.t-fields small,
+.t-test,
+.t-seal {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.live21 .t-live,
+.t-top,
+.t-foot,
+.t-test {
+  justify-content: space-between;
+}
+.live21 .t-live,
+.live21 .t-spot {
+  padding: 19px 22px;
+  min-width: 0;
+}
+.live21 .t-live {
+  gap: 15px;
+}
+.live21 .t-live > div:first-child {
+  flex: 1 1 310px;
+}
+.live21 .t-title h2 {
+  margin: 0;
+  font-size: 17px;
+}
+.live21 .t-live p,
+.live21 .t-foot p {
+  color: var(--muted);
+  margin: 7px 0 0;
+  font-size: 13px;
+  line-height: 1.55;
+  max-width: 72ch;
+}
+.live21 .t-live .actions {
+  margin: 0;
+  flex-wrap: wrap;
+}
+.live21 .t-filters {
+  gap: 6px;
+}
+.live21 .t-spot {
+  background: linear-gradient(115deg, #0c2819, #07170f 65%, #07140e);
+  border-color: #285f3a;
+}
+.t-top > div {
+  min-width: 0;
+  flex: 1 1 220px;
+  flex-wrap: nowrap;
+}
+.t-top > div strong {
+  font: 14px/1.6 var(--mono);
+  overflow-wrap: anywhere;
+}
+.t-top svg,
+.t-title svg,
+.t-fields svg,
+.t-route svg,
+.t-seal svg,
+.l-trail p .ico {
+  color: var(--mint);
+  flex: none;
+}
+.t-fields {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 16px 24px;
+  padding: 18px 0;
+  border-block: 1px solid #265134;
+  margin: 16px 0;
+}
+.t-fields > div,
+.t-route > div {
+  display: grid;
+  min-width: 0;
+  gap: 5px;
+  align-content: start;
+  overflow-wrap: anywhere;
+}
+.t-fields small,
+.t-route small {
+  color: #98bea4;
+  font: 11px var(--mono);
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+.t-fields small .ico,
+.l-trail p .ico,
+.t-seal .ico {
+  width: 14px;
+  height: 14px;
+  vertical-align: middle;
+}
+.t-fields strong {
+  font-size: clamp(16px, 1.5vw, 21px);
+  font-weight: 650;
+  line-height: 1.34;
+}
+.t-fields span,
+.t-proof small {
+  color: var(--muted);
+  font-size: 12px;
+  line-height: 1.55;
+}
+.t-route {
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) 20px minmax(0, 1fr);
+  gap: 14px;
+  border-radius: 9px;
+  padding: 14px;
+  background: #041009;
+  border: 1px solid #1d3a26;
+  margin: 12px 0;
+}
+.t-route span {
+  font: 12px/1.5 var(--mono);
+  color: #d4f3dc;
+}
+.live21 .t-foot p {
+  flex: 1 1 230px;
+  margin: 0;
+}
+.t-app,
+.t-account {
+  display: block;
+  max-width: 180px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+  font-size: 13px;
+}
+.t-app {
+  margin-top: 4px;
+  color: var(--muted);
+  font: 11px var(--mono);
+}
+.t-evidence {
+  margin: 9px 0 13px;
+}
+.t-proof {
+  border-radius: 8px;
+  border: 1px solid #214e33;
+  background: #0a2216;
+  padding: 11px 14px;
+  margin: 9px 0;
+}
+.t-proof b {
+  font-size: 14px;
+  color: #d0f7db;
+}
+.t-proof p {
+  margin: 4px 0 !important;
+}
+.t-seal {
+  font-size: 11px;
+  color: #9edda9;
+  gap: 6px;
+}
+.t-test {
+  gap: 10px;
+  margin: 16px 0 8px;
+}
+#detailin .t-issue {
+  color: #ffcd89;
+}
+.l-trail .t-chosen {
+  border-left: 2px solid #65ec82;
+  padding-left: 17px;
+}
+.l-trail .t-chosen:before {
+  left: -6px;
+}
+.l-trail .r-label {
+  white-space: normal;
+}
+#detailin .t-route {
+  grid-template-columns: minmax(0, 1fr);
+  gap: 6px;
+}
+#detailin .t-route .ico {
+  transform: rotate(90deg);
+}
+.live21 table .r-label + .r-label {
+  margin-left: 5px;
+}
+@container (max-width:760px) {
+  .live21 .t-fields {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .live21 .t-live,
+  .live21 .t-spot {
+    padding: 15px;
+  }
+  .live21 .t-top > div strong {
+    font-size: 13px;
+  }
+  .live21 .t-live button,
+  .live21 .t-foot button {
+    font-size: 12px;
+    padding-inline: 10px;
+  }
+}
+@container (max-width:490px) {
+  .live21 .t-route {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 6px;
+  }
+  .live21 .t-route .ico {
+    transform: rotate(90deg);
+  }
+  .live21 .t-title h2 {
+    font-size: 15px;
+  }
+  .live21 .t-fields {
+    gap: 16px 12px;
+  }
+  .live21 .t-fields small {
+    letter-spacing: 0;
+    gap: 5px;
+    font-size: 10px;
+  }
+  .live21 .t-fields strong {
+    font-size: 15px;
+  }
+  .live21 .t-foot button {
+    width: 100%;
+    justify-content: center;
+  }
+}

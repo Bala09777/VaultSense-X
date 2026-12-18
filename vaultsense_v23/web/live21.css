@@ -1,0 +1,203 @@
+/* Low-motion monitoring, scoped to the new console and file detail. */
+.live21 .r-stat strong {
+  font-size: clamp(19px, 2.25vw, 29px);
+  line-height: 1.2;
+  overflow-wrap: anywhere;
+}
+.live21 .r-stat {
+  min-width: 0;
+}
+.live21 .r-stat > span {
+  gap: 8px;
+  display: flex;
+  align-items: center;
+  color: var(--muted);
+  font-size: 13px;
+}
+.live21 .r-stat > span svg {
+  color: var(--mint);
+}
+.live21 .r-stat > small {
+  color: var(--muted);
+  font-size: 12px;
+}
+.live21 .r-stat:nth-child(1) {
+  border-color: #306940;
+  background: linear-gradient(120deg, #0c2b18, #06150d);
+}
+.live21 .r-stat:nth-child(1) strong {
+  color: var(--mint);
+}
+.live21 .l-hint {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  line-height: 1.55;
+  padding: 12px 15px;
+  border-radius: 10px;
+  background: #0c2216;
+  border: 1px solid #204c31;
+  color: #c7eed2;
+  font-size: 13px;
+}
+.live21 .l-hint .ico {
+  flex: none;
+  color: var(--mint);
+}
+.live21 .l-note {
+  margin: -5px 2px 3px;
+  color: var(--muted);
+  line-height: 1.6;
+  font-size: 12px;
+}
+.live21 .tablebox {
+  max-height: 455px;
+  overflow: auto;
+}
+.live21 table {
+  min-width: 615px;
+}
+.live21 .vx {
+  min-width: 0;
+  overflow: hidden;
+}
+.live21 .r-select {
+  flex-wrap: wrap;
+}
+.live21 .l-result {
+  min-width: 160px;
+  white-space: normal;
+  line-height: 1.6;
+}
+.live21 .r-card p {
+  max-width: 84ch;
+  line-height: 1.65;
+}
+.l-trail {
+  list-style: none;
+  margin: 17px 0 21px 6px;
+  padding: 0;
+  border-left: 1px solid #27583d;
+}
+.l-trail li {
+  position: relative;
+  margin: 0;
+  padding: 0 4px 12px 19px;
+  font-size: 13px;
+  overflow-wrap: anywhere;
+}
+.l-trail li:before {
+  position: absolute;
+  left: -5px;
+  top: 10px;
+  width: 9px;
+  height: 9px;
+  background: #6ef895;
+  border-radius: 50%;
+  box-shadow: 0 0 10px #62fc8b55;
+  content: "";
+}
+.l-trail li p {
+  margin: 8px 0;
+  font-size: 12px;
+  line-height: 1.55;
+}
+.l-trail .l-person {
+  background: #0a2416;
+  padding: 9px 12px;
+  border: 1px solid #1c462d;
+  border-radius: 8px;
+}
+.l-trail button.link {
+  max-width: 100%;
+  white-space: normal;
+  overflow-wrap: anywhere;
+  text-align: left;
+}
+.l-trail .actions button {
+  font-size: 12px;
+  min-height: 29px;
+  padding: 6px 10px;
+}
+@container (max-width:590px) {
+  .live21 .r-metrics {
+    grid-template-columns: 1fr 1fr;
+  }
+  .live21 .r-stat {
+    padding: 11px;
+  }
+  .live21 .r-stat span {
+    font-size: 11px;
+  }
+  .live21 .r-stat span .ico {
+    display: none;
+  }
+}
+
+/* Keep action columns accessible even at high VM zoom. */
+@container (max-width:815px) {
+  #body .live21 .tablebox {
+    overflow: auto;
+    max-height: 590px;
+  }
+  #body .live21 .tablebox :is(table, tbody) {
+    display: block;
+    min-width: 0;
+    width: 100%;
+  }
+  #body .live21 .tablebox thead {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    overflow: hidden;
+    clip-path: inset(50%);
+  }
+  #body .live21 .tablebox tr {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px 12px;
+    padding: 15px;
+    border-top: 1px solid #213d2d;
+  }
+  #body .live21 .tablebox tr td[data-col] {
+    display: block;
+    padding: 0;
+    min-width: 0;
+    border: none;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  #body .live21 .tablebox tr td[data-col]::before {
+    display: block;
+    content: attr(data-col);
+    color: var(--muted);
+    font: 11px var(--mono);
+    margin-bottom: 5px;
+  }
+  #body .live21 .tablebox tr td[data-col] :is(.link, .name, .smallpath, .l-result, .mono) {
+    max-width: 100%;
+    min-width: 0;
+    white-space: normal;
+    overflow-wrap: anywhere;
+  }
+  #body .live21 .tablebox td[data-col="Result"],
+  #body .live21 .tablebox td[data-col="Rules"],
+  #body .live21 .tablebox td[data-col="Feedback"] {
+    grid-column: 1/-1;
+  }
+  #body .live21 .tablebox td[data-col] button {
+    font-size: 12px;
+    padding-left: 8px;
+    padding-right: 8px;
+    max-width: 100%;
+    white-space: normal;
+  }
+  #body .live21 .tablebox td[data-col] button.link {
+    padding: 0;
+  }
+  #body .live21 .cardhead {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+}

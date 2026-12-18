@@ -1,0 +1,271 @@
+aside .brand {
+  margin-bottom: 23px;
+}
+nav {
+  gap: 2px;
+}
+nav button,
+.sidebottom > button {
+  padding: 8px 12px;
+}
+nav .label {
+  margin-top: 16px;
+}
+.sidebottom {
+  padding-top: 20px;
+}
+#login input {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 42px;
+  padding: 10px 13px;
+  margin-bottom: 9px;
+}
+#otp {
+  margin-top: 4px;
+}
+#login label {
+  margin-top: 15px;
+}
+#login {
+  padding-block: 36px;
+}
+.casebar,
+.caseend,
+.vxfinding,
+.vxcheck {
+  display: flex;
+  gap: 15px;
+  align-items: center;
+}
+.casebar {
+  margin: 17px 0;
+  padding: 17px 20px;
+  border-radius: 14px;
+  border: 1px solid #1c2e27;
+  background: linear-gradient(110deg, #0e1b16, #0d1814 75%);
+  flex-wrap: wrap;
+}
+.casebar .label {
+  color: var(--mint);
+  font-size: 10px;
+  letter-spacing: 0.09em;
+}
+.casebar h2 {
+  margin: 5px 0;
+}
+.casebar > div {
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.caseend {
+  margin-left: auto;
+}
+.caseicon {
+  color: var(--mint);
+  background: #162922;
+  display: grid;
+  place-items: center;
+  border-radius: 10px;
+  width: 40px;
+  height: 40px;
+}
+.caseicon svg {
+  width: 21px;
+  height: 21px;
+}
+.score {
+  display: inline-grid;
+  place-items: center;
+  min-width: 35px;
+  height: 33px;
+  background: #0e1b16;
+  border-radius: 9px;
+  padding: 0 6px;
+  color: var(--mint);
+  font-size: 15px;
+  font-variant-numeric: tabular-nums;
+}
+.score.hot {
+  background: #3b252f;
+  color: var(--red);
+}
+.score.warm {
+  background: #382f24;
+  color: var(--gold);
+}
+.vxnone {
+  padding: 20px;
+  border-top: 1px solid var(--line);
+  font-size: 13px;
+}
+.vx .cardhead {
+  padding: 17px 20px;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+.vx .cardhead button,
+.vx td button:not(.link) {
+  font-size: 12px;
+  padding: 7px 12px;
+  min-height: 32px;
+}
+.vx .tag {
+  white-space: nowrap;
+}
+.vx td {
+  max-width: 360px;
+  overflow-wrap: anywhere;
+  white-space: normal;
+}
+.vx .mono {
+  white-space: nowrap;
+}
+.vx td .actions {
+  gap: 6px;
+}
+.vbottom {
+  margin-bottom: 17px;
+}
+.vspace {
+  height: 17px;
+}
+.ministats,
+.vgrid,
+.vpair {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 15px;
+}
+.ministats {
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+}
+.ministats .card {
+  padding: 16px 20px;
+}
+.ministats b {
+  display: block;
+  font-size: 23px;
+  margin-top: 4px;
+  font-weight: 620;
+}
+.vxfinding {
+  font-size: 12px;
+  justify-content: space-between;
+  gap: 8px;
+  border-top: 1px solid var(--line);
+  padding: 9px 0;
+}
+.vxfinding > span:nth-child(2) {
+  flex: 1;
+  min-width: 0;
+  overflow-wrap: anywhere;
+}
+.vxedit {
+  margin: 18px 0;
+  border: 1px solid #1a2a23;
+  border-radius: 12px;
+  padding: 8px 16px 18px;
+  background: #0c1410;
+}
+.vxfield {
+  display: flex;
+  flex-direction: column;
+  gap: 6px;
+  font-size: 12px;
+  color: #aebeb0;
+  margin: 12px 0;
+}
+.vxfield > * {
+  min-width: 0;
+  width: 100%;
+  color: var(--text);
+  font-size: 14px;
+}
+.vxcheck {
+  font-size: 13px;
+  gap: 9px;
+  margin: 14px 0;
+}
+.vxcheck input {
+  width: 16px;
+  min-height: 16px;
+  height: 16px;
+  accent-color: var(--mint);
+}
+textarea {
+  resize: vertical;
+  width: 100%;
+  font: inherit;
+  background: #09110e;
+  color: var(--text);
+  border: 1px solid var(--line);
+  border-radius: 9px;
+  padding: 11px;
+}
+textarea:focus {
+  outline: 1px solid var(--mint);
+}
+#formerr {
+  color: var(--red);
+}
+.note {
+  white-space: pre-wrap;
+  overflow-wrap: anywhere;
+}
+#detailin .label {
+  display: block;
+  margin-top: 16px;
+}
+#detailin ol {
+  padding: 0 0 0 10px;
+}
+@media (max-height: 800px) and (min-width: 840px) {
+  aside .brand {
+    margin: 17px 10px;
+  }
+  nav button {
+    min-height: 33px;
+    padding: 6px 11px;
+  }
+  #device {
+    padding: 9px 12px;
+  }
+  #device p {
+    display: none;
+  }
+  .sidebottom {
+    padding-top: 12px;
+  }
+}
+@media (max-width: 770px) {
+  .vgrid {
+    grid-template-columns: 1fr;
+  }
+  .ministats {
+    grid-template-columns: 1fr 1fr;
+    gap: 9px;
+  }
+  .ministats .card {
+    padding: 11px 15px;
+  }
+  .caseicon {
+    display: none;
+  }
+  .caseend {
+    width: 100%;
+    justify-content: space-between;
+  }
+  .casebar {
+    padding: 15px;
+  }
+  .vx td {
+    min-width: 90px;
+  }
+  .vx td:first-child {
+    min-width: 140px;
+  }
+  .vxfinding {
+    flex-wrap: wrap;
+  }
+}

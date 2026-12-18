@@ -1,0 +1,125 @@
+.strip11 {
+  display: flex;
+  gap: 13px;
+  align-items: center;
+  background: #0d1713;
+  border: 1px solid #192822;
+  border-radius: 12px;
+  padding: 12px 18px;
+  margin-bottom: 18px;
+  color: var(--muted);
+  font-size: 13px;
+  flex-wrap: wrap;
+}
+.strip11 strong {
+  color: var(--text);
+}
+.strip11 > .ico {
+  color: var(--mint);
+}
+.strip11 > div {
+  margin-left: auto;
+  display: flex;
+  gap: 18px;
+  flex-wrap: wrap;
+}
+.hero11,
+.pair11 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 18px;
+  min-width: 0;
+}
+.hero11 {
+  padding: 26px;
+  align-items: center;
+  background: linear-gradient(115deg, #0c1814, var(--surface) 57%);
+}
+.rate11 {
+  font-size: 42px;
+  font-weight: 650;
+  letter-spacing: -1.5px;
+  margin: 10px 0;
+}
+.hero11 progress {
+  display: block;
+  width: 100%;
+  height: 10px;
+  accent-color: var(--mint);
+  border: none;
+  border-radius: 6px;
+  background: #16221d;
+  overflow: hidden;
+}
+.hero11 progress::-webkit-progress-bar {
+  background: #16221d;
+}
+.hero11 progress::-webkit-progress-value {
+  background: var(--mint);
+}
+.hero11 progress::-moz-progress-bar {
+  background: var(--mint);
+}
+.hero11 dl {
+  margin: 0 0 0 15px;
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0 22px;
+}
+.hero11 dd,
+.hero11 dt {
+  border-bottom: 1px solid var(--line);
+  padding: 11px 0;
+}
+.hero11 dd {
+  font: 600 15px var(--mono);
+  text-align: right;
+}
+.hero11 p {
+  font-size: 13px;
+  margin: 12px 0 0;
+  color: var(--muted);
+}
+.stack > .stack {
+  margin: 0;
+}
+.stack:empty {
+  display: none;
+}
+#body[data-page="recovery"] > .stack {
+  margin: 18px 0;
+}
+@media (max-height: 890px) {
+  aside .brand {
+    margin: 17px 9px 20px;
+  }
+  nav {
+    gap: 2px;
+  }
+  nav button {
+    padding: 8px 10px;
+  }
+}
+@media (max-width: 770px) {
+  .hero11,
+  .pair11 {
+    grid-template-columns: 1fr;
+  }
+  .hero11 {
+    padding: 18px;
+  }
+  .hero11 dl {
+    margin-left: 0;
+  }
+  .strip11 > div {
+    margin-left: 0;
+    gap: 12px;
+  }
+  .strip11 {
+    gap: 9px;
+    padding: 12px;
+  }
+  .rate11 {
+    font-size: 34px;
+  }
+}

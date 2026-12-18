@@ -1,0 +1,314 @@
+/* 1.4. The lighting is rendered once into local textures. */
+#sign .skybox {
+  background: #020803 url(/assets/sky.webp) center / 100% 100% no-repeat;
+}
+#sign .skybox > :not(.rain, .rain-streams),
+#sign .skybox::after,
+#intro .skybox > :not(.rain) {
+  display: none;
+}
+.rain {
+  mask: none;
+  opacity: 0.86;
+}
+#sign .skybox,
+.jewel .sweep,
+.retina,
+.globe {
+  contain: paint;
+}
+.jewel .aura {
+  animation: none;
+  opacity: 0.9;
+}
+.jewel .dial,
+.retina:before {
+  background: url(/assets/scope.webp) center / 100% 100% no-repeat;
+  animation: turn 15s linear infinite;
+}
+.jewel .dial::before,
+.jewel .radar,
+.retina .fan {
+  display: none;
+}
+.jewel .lens {
+  background: url(/assets/visor.webp) center / 100% 100% no-repeat;
+  mask: none;
+  animation: turn 56s linear infinite reverse;
+}
+.jewel .piece {
+  width: 100%;
+  aspect-ratio: 900/780;
+}
+.jewel .crest,
+.retina img,
+.distance b,
+.glint::after,
+.rail i,
+.globe {
+  filter: none;
+}
+.retina img {
+  width: 90%;
+}
+.retina::before {
+  animation-duration: 8.6s;
+}
+.jewel .dock {
+  transform: none;
+  aspect-ratio: 748/148;
+  background: url(/assets/deck.webp) center / 100% 100% no-repeat;
+}
+.jewel .glint {
+  animation: breathe 2.45s ease-in-out infinite alternate;
+}
+.jewel .sweep i,
+.retina .sweep i {
+  mask: none;
+  mix-blend-mode: normal;
+  background: url(/assets/sweep.webp) bottom center / 100% 47% no-repeat;
+  top: -94%;
+  animation: scanDown 3.28s cubic-bezier(0.43, 0.16, 0.52, 0.91) infinite;
+}
+.retina .sweep i {
+  animation-duration: 2.65s;
+}
+.sweep i:after {
+  display: none;
+}
+/* A pair of small light streaks replaces a large clipped conic gradient. */
+.access-surface .trace {
+  position: absolute;
+  inset: 0;
+  animation: none;
+  background: none;
+  z-index: 1;
+  pointer-events: none;
+}
+.trace::before,
+.trace::after {
+  content: "";
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 55%;
+  height: 1.5px;
+  background: linear-gradient(90deg, transparent, #35ff77, #a6ffb8, transparent);
+  animation: vsxEdge 4.8s ease-in-out infinite alternate;
+}
+.trace::after {
+  top: auto;
+  bottom: 0;
+  animation-direction: alternate-reverse;
+}
+@keyframes vsxEdge {
+  from {
+    transform: translateX(-82%);
+    opacity: 0.52;
+  }
+  to {
+    transform: translateX(160%);
+    opacity: 1;
+  }
+}
+dialog::backdrop,
+dialog[open]::backdrop {
+  backdrop-filter: none;
+  background: #000e08c9;
+}
+html.in-film :is(#sign, #console) {
+  visibility: hidden;
+}
+#intro,
+#intro .gate,
+#intro .gate video {
+  animation: none;
+  transform: none;
+  opacity: 1;
+}
+#intro .gate::after,
+#intro .reticle,
+#intro .irisFlash,
+#intro .bootlog,
+#intro .flare {
+  display: none;
+}
+#intro:not(.no-film) .stage,
+#intro:not(.no-film) .skybox {
+  display: none;
+}
+#intro .gate {
+  background: #010503;
+  display: grid;
+  place-items: center;
+}
+#intro .gate video {
+  object-fit: contain;
+  display: block;
+  max-width: 100%;
+  max-height: 100%;
+  width: 100%;
+  height: 100%;
+  min-height: 0;
+  min-width: 0;
+}
+@media (min-aspect-ratio: 6/5) and (max-aspect-ratio: 19/10) {
+  #intro .gate video {
+    object-fit: cover;
+  }
+}
+#intro .progress-line {
+  animation-duration: 6.6s;
+}
+#intro.no-film .stage {
+  animation: enter 0.45s ease-out;
+}
+#intro.no-film .wordmark,
+#intro.no-film .wordmark b,
+#intro.no-film .identity {
+  animation: enter 0.5s ease-out;
+}
+#intro.no-film .sweep i {
+  animation-delay: 0s;
+}
+#intro.no-film .progress-line {
+  display: none;
+}
+#intro.no-film .gate {
+  display: none;
+}
+
+html.compact-fx .heading .headscene .tides,
+html.compact-fx .jewel .lens {
+  animation: none;
+}
+html.compact-fx .jewel .dial {
+  animation-duration: 18s;
+}
+html.compact-fx .jewel .distance,
+html.compact-fx .shafts {
+  opacity: 0.6;
+}
+/* Two-core displays keep the centre steady while the ring and light move. */
+html.compact-fx #sign .jewel {
+  contain: paint;
+}
+html.compact-fx #sign .jewel .piece {
+  animation: none;
+}
+html.compact-fx #sign .jewel .shafts {
+  display: none;
+}
+html.compact-fx #sign .jewel .dial,
+html.compact-fx #sign .jewel .sweep i {
+  will-change: transform;
+}
+html.compact-fx #sign .rain {
+  will-change: transform;
+}
+html.compact-fx #sign .access-surface {
+  transform: translateZ(0);
+}
+html.compact-fx #console .heading .globe {
+  mask: none;
+}
+html.compact-fx #sign .jewel .aura {
+  opacity: 0.78;
+}
+html.compact-fx #sign .jewel .spark {
+  animation-duration: 7s;
+}
+html.still .glint {
+  opacity: 0.85;
+}
+html.still .sweep i {
+  display: none;
+}
+html.sleep :is(.jewel, .retina, .trace) * {
+  animation-play-state: paused !important;
+}
+
+/* Keep the animated surface as small as the artwork on slow displays. */
+html.compact-fx .heading > .headscene,
+html.compact-fx .optic {
+  mask: none;
+}
+html.compact-fx .kpi::after,
+html.compact-fx .kpi .optic i:after {
+  animation: none;
+  filter: none;
+}
+html.compact-fx .kpi::after {
+  opacity: 0.25;
+}
+html.compact-fx .kpi .optic i {
+  background: linear-gradient(90deg, transparent, rgba(var(--glow), 0.46));
+}
+html.compact-fx .kpi .optic i::after {
+  opacity: 0;
+}
+html.compact-fx .chart .bar,
+html.compact-fx .wheel > svg,
+html.compact-fx .brand img,
+html.compact-fx .headingLaser,
+html.compact-fx .casebar svg,
+html.compact-fx .iconblock svg {
+  filter: none;
+}
+html.compact-fx .wheel::after {
+  mask: none;
+  background: none;
+  border: 1px dashed #3aff7550;
+  animation: none;
+}
+html.compact-fx .wheel::before {
+  animation: none;
+}
+@media (min-width: 820px) {
+  html.compact-fx [data-view="home"] .globe {
+    left: 56%;
+    width: 44%;
+  }
+}
+html.compact-fx #sign .rain[hidden] {
+  display: none;
+}
+.rain-streams {
+  position: absolute;
+  inset: 0;
+  display: flex;
+  overflow: hidden;
+  contain: strict;
+  pointer-events: none;
+}
+.rain-streams canvas {
+  width: 0;
+  min-width: 0;
+  flex: 1 1 0;
+  height: 200%;
+  animation: rainFlow 6.3s linear infinite;
+  will-change: transform;
+}
+.rain-streams canvas:nth-child(2n) {
+  animation-duration: 8.4s;
+  animation-delay: -2.8s;
+}
+.rain-streams canvas:nth-child(3n) {
+  animation-duration: 5.6s;
+  animation-delay: -2.2s;
+}
+.rain-streams canvas:nth-child(5n) {
+  animation-duration: 7.4s;
+  animation-delay: -3.4s;
+}
+.rain-streams canvas:nth-child(7n) {
+  animation-duration: 9.25s;
+}
+@keyframes rainFlow {
+  from {
+    transform: translateY(-50%);
+  }
+  to {
+    transform: translateY(0);
+  }
+}

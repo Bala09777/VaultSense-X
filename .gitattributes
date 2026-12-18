@@ -1,0 +1,8 @@
+* text=auto eol=lf
+vaultsense_v23/** -text
+*.png binary
+*.zip binary
+*.webp binary
+*.webm binary
+*.woff binary
+*.txt -text

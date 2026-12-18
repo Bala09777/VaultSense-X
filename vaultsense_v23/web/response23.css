@@ -1,0 +1,137 @@
+.x23.card {
+  padding: 20px;
+  min-width: 0;
+  background: linear-gradient(118deg, #0b2819, #06150e 72%);
+  border: 1px solid #29533a;
+  border-radius: 14px;
+}
+.x23-top,
+.x23-bottom,
+.x23 h2,
+.x23-track > div,
+.x23-results li {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+.x23-top,
+.x23-bottom {
+  justify-content: space-between;
+  flex-wrap: wrap;
+}
+.x23 h2 {
+  font-size: 17px;
+  margin: 0;
+}
+.x23 svg,
+.x23-results svg {
+  color: var(--mint);
+  flex: none;
+}
+.x23 .primary svg {
+  color: inherit;
+}
+.x23 p,
+.x23-result p,
+.x23-results p {
+  font-size: 13px;
+  line-height: 1.58;
+  color: #b0cbbb;
+  margin: 9px 0 0;
+}
+.x23-track {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(175px, 100%), 1fr));
+  gap: 8px;
+  margin: 17px 0 4px;
+}
+.x23-track > div {
+  background: #06160c;
+  border: 1px solid #20432e;
+  padding: 14px 12px;
+  border-radius: 9px;
+  min-width: 0;
+}
+.x23-track span {
+  display: grid;
+  gap: 4px;
+  font-size: 14px;
+}
+.x23-track small,
+.x23-result small {
+  font-size: 12px;
+  line-height: 1.4;
+  color: #9cb8a5;
+}
+.x23-bottom {
+  margin-top: 12px;
+}
+.x23-bottom p {
+  margin: 0;
+  flex: 1 1 260px;
+  max-width: 65ch;
+}
+.x23-bottom .actions {
+  margin: 0;
+}
+.x23-result {
+  margin: 14px 0;
+  padding: 14px;
+  border: 1px solid #284934;
+  background: #071911;
+  border-radius: 11px;
+  overflow-wrap: anywhere;
+}
+.x23-result .x23-file,
+.x23-result code {
+  display: block;
+  font: 12px/1.6 var(--mono);
+  color: #bed8c7;
+  margin: 6px 0 12px;
+  white-space: normal;
+  overflow-wrap: anywhere;
+}
+.x23-result summary {
+  cursor: pointer;
+  font-size: 13px;
+  color: var(--mint);
+  margin-bottom: 10px;
+}
+.x23-result details {
+  font-size: 12px;
+}
+.x23-results {
+  list-style: none;
+  padding: 0;
+  margin: 16px 0;
+}
+.x23-results li {
+  align-items: flex-start;
+  border-bottom: 1px solid #203627;
+  padding: 14px 0;
+  font-size: 14px;
+}
+.x23-results p {
+  margin: 4px 0 0;
+}
+@media (max-width: 600px) {
+  .x23.card {
+    padding: 14px;
+  }
+  .x23-bottom button {
+    width: 100%;
+    justify-content: center;
+  }
+  .x23-track {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+  .x23-track > div {
+    display: grid;
+    gap: 6px;
+    align-content: start;
+    padding: 11px;
+  }
+  .x23 .actions {
+    width: 100%;
+  }
+}

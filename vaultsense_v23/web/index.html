@@ -1,0 +1,270 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>VaultSense X · Data protection console</title>
+    <meta name="theme-color" content="#020905" />
+    <link rel="preload" href="/assets/display.woff" as="font" type="font/woff" crossorigin />
+    <link rel="preload" href="/assets/body.woff" as="font" type="font/woff" crossorigin />
+    <link rel="icon" href="/assets/logo.svg" />
+    <link rel="stylesheet" href="/assets/style.css" />
+    <link rel="stylesheet" href="/assets/suite.css" />
+    <link rel="stylesheet" href="/assets/premium.css" />
+    <link rel="stylesheet" href="/assets/cinema.css" />
+    <link rel="stylesheet" href="/assets/phosphor.css" />
+    <link rel="stylesheet" href="/assets/motion.css" />
+    <link rel="stylesheet" href="/assets/health15.css" />
+    <link rel="stylesheet" href="/assets/center20.css" />
+    <link rel="stylesheet" href="/assets/live21.css" />
+    <link rel="stylesheet" href="/assets/trace22.css" />
+    <link rel="stylesheet" href="/assets/response23.css" />
+    <script src="/assets/health15.js" defer></script>
+    <script src="/assets/main.js" defer></script>
+    <script src="/assets/suite.js" defer></script>
+    <script src="/assets/center20.js" defer></script>
+    <script src="/assets/live21.js" defer></script>
+    <script src="/assets/trace22.js" defer></script>
+    <script src="/assets/response23.js" defer></script>
+    <script src="/assets/premium.js" defer></script>
+    <script src="/assets/field.js" defer></script>
+    <script src="/assets/cinema.js" defer></script>
+  </head>
+  <body>
+    <div id="sign" class="sign">
+      <div class="skybox" aria-hidden="true">
+        <canvas class="rain"></canvas>
+        <div class="floor"></div>
+        <div class="mist"></div>
+        <div class="stars"></div>
+        <div class="tides"></div>
+        <div class="horizon"></div>
+      </div>
+      <div class="entrance">
+        <div class="station"><i></i><i></i><i></i><span>Local console</span></div>
+        <div class="movie-tools">
+          <button
+            type="button"
+            class="filmToggle"
+            data-replay
+            title="Replay intro"
+            aria-label="Replay intro"
+          >
+            <span data-i="replay"></span><span>Replay intro</span>
+          </button>
+          <button
+            type="button"
+            class="filmToggle"
+            data-motion
+            aria-pressed="true"
+            title="Turn motion off"
+            aria-label="Interface motion"
+          >
+            <span data-i="motion"></span><span class="motion-name">Motion on</span>
+          </button>
+        </div>
+      </div>
+      <div class="loginpanel">
+        <section class="showcase" aria-label="VaultSense X">
+          <div id="insignia" class="insignia" aria-hidden="true">
+            <div class="jewel">
+              <div class="aura"></div>
+              <div class="dial"></div>
+              <div class="shafts"></div>
+              <div class="dock"><div class="radar"></div></div>
+              <div class="glint"></div>
+              <div class="piece">
+                <img
+                  class="crest"
+                  src="/assets/emblem.webp"
+                  width="880"
+                  height="880"
+                  alt=""
+                  fetchpriority="high"
+                />
+              </div>
+              <div class="spark"></div>
+              <div class="lens"></div>
+              <div class="sweep"><i></i></div>
+              <div class="distance"><b></b><b></b><b></b><b></b></div>
+            </div>
+            <div class="wordmark"><span>VaultSense</span> <b>X</b></div>
+            <div class="identity">Data protection console</div>
+          </div>
+        </section>
+        <div class="access-surface">
+          <div class="trace" aria-hidden="true"></div>
+          <form id="login">
+            <div class="access-top">
+              <div class="pass-icon" data-i="lock"></div>
+              <span class="overline">Local access</span
+              ><span class="cornerbars" aria-hidden="true"></span>
+            </div>
+            <h1>Unlock workspace</h1>
+            <div class="tty-prompt" aria-hidden="true">
+              <b>&gt;_</b> <span>waiting for credentials</span>
+            </div>
+            <p>
+              Admin code works once for 10 minutes. Press Enter in the Kali terminal for a fresh code.
+            </p>
+            <label for="account">Account</label>
+            <div class="infield">
+              <span data-i="user"></span
+              ><input id="account" value="local-admin" autocomplete="username" maxlength="48" required />
+            </div>
+            <label for="code">Sign-in code</label>
+            <div class="infield">
+              <span data-i="key"></span
+              ><input
+                id="code"
+                autocomplete="off"
+                type="password"
+                placeholder="Terminal or assigned account code"
+                spellcheck="false"
+                required
+                maxlength="100"
+              />
+            </div>
+            <label for="otp">Authenticator code <span>If enabled</span></label>
+            <div class="infield">
+              <span data-i="totp"></span
+              ><input
+                id="otp"
+                inputmode="numeric"
+                autocomplete="one-time-code"
+                placeholder="6-digit code"
+                aria-label="Authenticator code if enrolled"
+                maxlength="6"
+              />
+            </div>
+            <div id="loginerr" role="alert"></div>
+            <button class="primary" type="submit">Unlock console <span data-i="arrow"></span></button>
+            <small><span data-i="shield"></span> Local session &nbsp;·&nbsp; Expires in one hour</small>
+          </form>
+        </div>
+      </div>
+      <div class="entryfoot">
+        <span><i></i>Kali Linux &nbsp; / &nbsp; Local lab</span
+        ><span>V2.3 &nbsp; / &nbsp; Terminal</span>
+      </div>
+    </div>
+    <section id="intro" hidden aria-label="VaultSense X introduction">
+      <div class="skybox" aria-hidden="true">
+        <canvas class="rain"></canvas>
+        <div class="floor"></div>
+        <div class="mist"></div>
+        <div class="stars"></div>
+        <div class="tides"></div>
+        <div class="horizon"></div>
+      </div>
+
+      <div class="stage" aria-hidden="true"></div>
+      <div class="gate" aria-hidden="true"></div>
+      <button type="button" id="skipFilm">Skip intro <span data-i="next"></span></button>
+      <div class="progress-line" aria-hidden="true"></div>
+    </section>
+
+    <div id="console" hidden>
+      <button id="shade" aria-label="Close menu" data-action="dismiss"></button>
+      <aside>
+        <div class="brand"><img src="/assets/logo.svg" alt="" />VaultSense <b>X</b></div>
+        <div class="label navtitle">Workspace</div>
+        <nav id="nav"></nav>
+        <div class="sidebottom">
+          <div id="device"></div>
+          <button data-action="logout"><span data-i="out"></span>Sign out</button>
+        </div>
+      </aside>
+      <main>
+        <header>
+          <button class="iconbtn hamburger" data-action="menu" aria-label="Open menu">
+            <span data-i="menu"></span>
+          </button>
+          <div class="crumb">
+            <span class="hide-small">Workspace &nbsp; / &nbsp;</span><b id="location"></b>
+          </div>
+          <div class="spacer"></div>
+          <button
+            id="summaryTerminal"
+            type="button"
+            aria-label="Open terminal"
+            aria-haspopup="dialog"
+            title="Open terminal"
+          >
+            <b aria-hidden="true">&gt;_</b><span>Terminal</span>
+          </button>
+          <div class="movie-tools">
+            <button
+              type="button"
+              title="Replay intro"
+              class="iconbtn"
+              data-replay
+              aria-label="Replay intro"
+            >
+              <span data-i="replay"></span>
+            </button>
+            <button
+              type="button"
+              title="Turn motion off"
+              class="iconbtn"
+              data-motion
+              aria-label="Interface motion"
+              aria-pressed="true"
+            >
+              <span data-i="motion"></span>
+            </button>
+          </div>
+          <span id="status"></span>
+          <select id="scope" aria-label="Data source">
+            <option value="SANDBOX">My sandbox</option>
+            <option value="SIMULATED">Lab examples</option>
+          </select>
+          <button data-action="refresh" aria-label="Refresh view" title="Refresh view" class="iconbtn">
+            <span data-i="refresh"></span>
+          </button>
+        </header>
+        <section class="workspace">
+          <div class="heading">
+            <div class="headscene" aria-hidden="true">
+              <canvas class="globe"></canvas>
+              <div class="hatch"></div>
+              <div class="tides"></div>
+              <div class="headseal">
+                <div></div>
+                <img alt="" width="170" height="170" src="/assets/emblem.webp" />
+              </div>
+            </div>
+            <div>
+              <div id="route" aria-hidden="true"></div>
+              <h1 id="title"></h1>
+              <p id="subtitle"></p>
+            </div>
+            <div id="tools" class="actions"></div>
+            <div class="telemetry" aria-hidden="true">
+              <div class="ttytop"><i></i> Monitor output</div>
+              <div id="readout"></div>
+            </div>
+            <div class="headingLaser" aria-hidden="true"></div>
+          </div>
+          <div id="error" hidden role="alert"></div>
+          <div id="notice"></div>
+          <div id="filter" hidden>
+            <input
+              id="search"
+              type="search"
+              placeholder="Search by file, rule or evidence"
+              aria-label="Search records"
+            /><select id="narrow" aria-label="Filter records"></select>
+          </div>
+          <div id="body"></div>
+          <footer>
+            <span>VaultSense X &nbsp; v2.3 Terminal Lab</span
+            ><span>Local storage &nbsp; / &nbsp; UTC unless marked</span>
+          </footer>
+        </section>
+      </main>
+    </div>
+    <dialog id="details" aria-labelledby="dlgtitle"><div id="detailin"></div></dialog>
+    <div id="toast" role="status" hidden></div>
+  </body>
+</html>
